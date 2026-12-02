@@ -1,0 +1,170 @@
+{
+  "base_sha256": "1baddcf4ca17abea4c0913c2bacae98416b0daf4ea12334578a224ca38758ca2",
+  "ipa_sha256": "f22a086cf25daf9190143295294583ac0980a942649f391bedab39d8b6b43883",
+  "bytes": 1847187499,
+  "playable_songs": 239,
+  "library_charts": 1073,
+  "added_songs": [
+    {
+      "id": "tl0234",
+      "uniqueId": 1257,
+      "title": "Chain Chronicle Normal Battle Medley",
+      "genre": 6,
+      "courses": [
+        "Ura",
+        "Oni",
+        "Hard",
+        "Normal",
+        "Easy"
+      ],
+      "preview_ms": 9303,
+      "lag_samples": 0,
+      "audio_sha256": "d0a54c23339101e59c1e0718a59bd30a244d01c3aed6b2870667ce14bda94bf8",
+      "chart_source_sha256": "130bf18715f11ba3aee0741805b09634bfee05504192611e9d5af5a6f7a11509"
+    },
+    {
+      "id": "tl0235",
+      "uniqueId": 1258,
+      "title": "Chain Chronicle Final Battle Medley",
+      "genre": 6,
+      "courses": [
+        "Ura",
+        "Oni",
+        "Hard",
+        "Normal",
+        "Easy"
+      ],
+      "preview_ms": 74227,
+      "lag_samples": 0,
+      "audio_sha256": "ae602308093fcb0f09052c2134a981d395af4c886e691242b44f11b3dd2549fc",
+      "chart_source_sha256": "483af5f0f4a6f604a0de2cb8a8f1f9e91fe1416612ab075d05d9a1e5bd4a8bdd"
+    },
+    {
+      "id": "tl0236",
+      "uniqueId": 1259,
+      "title": "Chain Chronicle Total War Medley",
+      "genre": 6,
+      "courses": [
+        "Ura",
+        "Oni",
+        "Hard",
+        "Normal",
+        "Easy"
+      ],
+      "preview_ms": 47982,
+      "lag_samples": 0,
+      "audio_sha256": "a20d1950d0e941baf0931209234107d996519e2a321c4ff86f9d1115f675c68b",
+      "chart_source_sha256": "a5d4059eac3892b45e4b4145aca093fcbba70017687849dc45e87c837b5e6d6c"
+    },
+    {
+      "id": "tl0237",
+      "uniqueId": 1260,
+      "title": "Mitsuboshi",
+      "genre": 6,
+      "courses": [
+        "Ura",
+        "Oni",
+        "Hard",
+        "Normal",
+        "Easy"
+      ],
+      "preview_ms": 54947,
+      "lag_samples": 0,
+      "audio_sha256": "da2800d53e61bbe94fc12a63a2a2420e6250996a7b77764f1207e4d954ee2738",
+      "chart_source_sha256": "a7e5cb63a6a35715fd0186536ce43e6f13f5589bb70fcd08804a8ebb5d1ceb3f"
+    },
+    {
+      "id": "tl0238",
+      "uniqueId": 1261,
+      "title": "Xevel",
+      "genre": 6,
+      "courses": [
+        "Oni",
+        "Hard",
+        "Normal",
+        "Easy"
+      ],
+      "preview_ms": 47910,
+      "lag_samples": 0,
+      "audio_sha256": "bb2cebc1dc7964adf53cfced0da0c2997ebaaf05a4fdefebb5dc9fc6bcf96934",
+      "chart_source_sha256": "98216484a9b1007f917f6baf70fe844974f0d4147cc2fb92cda0bc5e3cfb73a3"
+    },
+    {
+      "id": "tl0239",
+      "uniqueId": 1262,
+      "title": "Music Revolver",
+      "genre": 6,
+      "courses": [
+        "Ura",
+        "Oni",
+        "Hard",
+        "Normal",
+        "Easy"
+      ],
+      "preview_ms": 23656,
+      "lag_samples": 0,
+      "audio_sha256": "d42549f04421d3ebec342a170e1b126c7455b0d8b651df0bf6a52348b3ec6b07",
+      "chart_source_sha256": "565bd8ba4c7d1883b37e25dc860c0584fdf532883afc025d34f9db5793bd7363"
+    },
+    {
+      "id": "tl0240",
+      "uniqueId": 1263,
+      "title": "Try!-Tough!-Tight!",
+      "genre": 6,
+      "courses": [
+        "Ura",
+        "Oni",
+        "Hard",
+        "Normal",
+        "Easy"
+      ],
+      "preview_ms": 5095,
+      "lag_samples": 0,
+      "audio_sha256": "b336f35dc05c408fc213674c992f06fc1185e43614964fa49f91068004e752cc",
+      "chart_source_sha256": "76e067bb4e874e88fecddc4db3f47c0ccc9058962b90adcc7e5be58008efbc6e"
+    },
+    {
+      "id": "tl0241",
+      "uniqueId": 1264,
+      "title": "Bunny Girl",
+      "genre": 0,
+      "courses": [
+        "Oni",
+        "Hard",
+        "Normal",
+        "Easy"
+      ],
+      "preview_ms": 85741,
+      "lag_samples": 0,
+      "audio_sha256": "cf1477d998862a9e92eb20eb4a4cc0b7fb9cd512a427d148de0d2c9be7b43a0a",
+      "chart_source_sha256": "df64a12b3f48957a02d4cfae98cc2862e43fc2f1b6dd8059d353a1a12d46448e"
+    },
+    {
+      "id": "tl0242",
+      "uniqueId": 1265,
+      "title": "Jingle Bells No. 765",
+      "genre": 3,
+      "courses": [
+        "Ura",
+        "Oni",
+        "Hard",
+        "Normal",
+        "Easy"
+      ],
+      "preview_ms": 23575,
+      "lag_samples": 0,
+      "audio_sha256": "f33ccd3d7f0f8d045ac2825d52ea75c0be046d9acbe63954023d4c732818b567",
+      "chart_source_sha256": "4aad34b994da2de7fd11f08eb4e295414005c882e5a4c61ffa3efc591bc6cc81"
+    }
+  ],
+  "prior_resource_entries_preserved": 1560,
+  "new_sound_banks": 9,
+  "new_charts": 43,
+  "updated_tables": [
+    "musicinfo",
+    "songinfo",
+    "wordlist"
+  ],
+  "native_chart_samples": 2,
+  "on_device": "Not run; requires signing"
+}
